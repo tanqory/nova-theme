@@ -4,6 +4,16 @@ A standalone Tanqory theme. Runs **offline** with mock data; depends on
 its own `lib/tanqory/` glue (no framework package to install). The model: **React component = block**,
 **content = JSON tree** (not HTML), edited by the visual editor.
 
+## Try Nova on a Tanqory store
+
+[See Nova in the Tanqory Theme Store](https://tanqory.com/themes/nova?utm_source=github&utm_medium=referral&utm_campaign=tnq-nova-readme&utm_content=theme-listing).
+The listing shows the Halden demo on desktop and mobile. Select **Try theme**
+to add Nova as a draft to an existing store and preview your own products.
+If you need a new store, select **Start free** first. Nova is free on every
+Tanqory plan.
+
+## Run Nova locally
+
 ```bash
 pnpm install       # pnpm is the package manager for this repo (see packageManager)
 pnpm dev           # → http://localhost:4321  (offline, mock data)
